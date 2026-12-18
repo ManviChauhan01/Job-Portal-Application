@@ -279,12 +279,7 @@ Configured **GitHub Actions** to automatically run workflows on every push and p
 -  Higher reliability and maintainability of the codebase
 
 
-##  Author
 
-**Sandun Munasinghe**
-📧 [e20259@eng.pdn.ac.lk](mailto:e20259@eng.pdn.ac.lk)
-📧 [msandunlakshan2001@gmail.com](mailto:msandunlakshan2001@gmail.com)
-🔗 [GitHub Profile](https://github.com/SandunMunasinghe20)
 
 
 
