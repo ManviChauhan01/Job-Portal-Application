@@ -1,0 +1,34 @@
+# --- BACKEND (Java / Spring Boot) ---
+/Backend/target/
+*.jar
+*.war
+*.class
+*.log
+hs_err_pid*
+
+# IntelliJ / Eclipse
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# --- FRONTEND (React) ---
+/Frontend/node_modules/
+/Frontend/build/
+/Frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+
+# --- SYSTEM ---
+.DS_Store
+Thumbs.db
+
+# --- GIT ---
+*.orig
+
+/Backend/src/main/resources/application.properties
+
+/Backend/error.txt
